@@ -1,0 +1,17 @@
+{
+  "name": "Property Service Job Tracker",
+  "short_name": "Property Jobs",
+  "description": "Private job tracker for property service work.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7f1",
+  "theme_color": "#245f37",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
